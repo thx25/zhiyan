@@ -1,0 +1,16 @@
+{
+  "name": "智研 · 考研备考工具",
+  "short_name": "智研",
+  "description": "考研备考一站式工具：学习计划生成、每日打卡、方向校准、倒计时、提醒、考场酒店与路线。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f5fb",
+  "theme_color": "#6d5efc",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
